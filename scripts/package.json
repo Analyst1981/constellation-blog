@@ -1,0 +1,14 @@
+{
+  "name": "constellation-blog-scripts",
+  "version": "1.0.0",
+  "description": "星座博客部署和维护脚本",
+  "scripts": {
+    "deploy:vercel": "./deploy.sh vercel",
+    "deploy:netlify": "./deploy.sh netlify", 
+    "deploy:docker": "./deploy.sh docker",
+    "deploy:cloudbase": "./deploy.sh cloudbase",
+    "health-check": "curl -f http://localhost:3000/api/health || exit 1",
+    "backup": "node backup.js",
+    "optimize": "node optimize.js"
+  }
+}
